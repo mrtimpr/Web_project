@@ -1,10 +1,96 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты</title>
+  <link href="/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f5f6f8; }
+    .app-shell { min-height: 100vh; }
+    .sidebar {
+      width: 230px;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #1f2329 0%, #161a1f 100%);
+    }
+    .sidebar .brand,
+    .sidebar .nav-link,
+    .sidebar .sidebar-footer,
+    .sidebar .user-badge { color: #fff; }
+    .sidebar .nav-link {
+      border-radius: .5rem;
+      color: rgba(255,255,255,.85);
+      padding: .65rem .8rem;
+    }
+    .sidebar .nav-link:hover,
+    .sidebar .nav-link.active { background: #0d6efd; color: #fff; }
+    .sidebar .muted-link { color: rgba(255,255,255,.7); text-decoration: none; display:block; margin-bottom:.75rem; }
+    .content-area { flex: 1; }
+    .page-title { font-size: clamp(2rem, 4vw, 3rem); }
+    .contact-card { max-width: 520px; }
+    @media (max-width: 991.98px) { .sidebar { width: 100%; min-height: auto; } }
+  </style>
 </head>
 <body>
+  <div class="d-lg-flex app-shell">
+    <aside class="sidebar d-flex flex-column p-3 shadow">
+      <div>
+        <div class="brand fs-4 mb-4">🅱 Меню</div>
+        <nav class="nav flex-column gap-1">
+          <a class="nav-link" href="/">🏠 Главная</a>
+          <a class="nav-link" href="/catalog">🗂 Категории</a>
+          <a class="nav-link" href="#">🛒 Заказы</a>
+          <a class="nav-link active" href="/contacts">✉ Контакты</a>
+        </nav>
+      </div>
+      <div class="mt-auto pt-5">
+        <div class="bg-dark bg-opacity-50 rounded-3 p-3 mb-3 sidebar-footer">
+          <a class="muted-link" href="#">Профиль</a>
+          <a class="muted-link mb-0" href="#">Выход</a>
+        </div>
+        <div class="user-badge small fw-semibold">Пользователь ▾</div>
+      </div>
+    </aside>
+
+    <main class="content-area p-4 p-xl-5">
+      <section class="container-fluid">
+        <div class="text-center py-3 py-xl-4">
+          <h1 class="page-title mb-5">Контакты</h1>
+        </div>
+
+        <div class="row g-5 justify-content-center align-items-start">
+          <div class="col-lg-5">
+            <div class="card shadow-sm contact-card">
+              <div class="card-body p-4">
+                <form action="/contacts" method="post">
+                  <div class="mb-3">
+                    <label for="name" class="form-label">Имя</label>
+                    <input type="text" class="form-control" id="name" name="name">
+                  </div>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Почта</label>
+                    <input type="email" class="form-control" id="email" name="email">
+                  </div>
+                  <div class="mb-3">
+                    <label for="message" class="form-label">Сообщение</label>
+                    <textarea class="form-control" id="message" name="message" rows="4"></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Отправить</button>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h2 class="h3 mb-3">Наши контакты</h2>
+            <p class="text-secondary">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p class="text-secondary">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p class="text-secondary">While these feedback styles cannot be styled with CSS, you can still customize the feedback text through JavaScript.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
 
 </body>
 </html>

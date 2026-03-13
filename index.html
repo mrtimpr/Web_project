@@ -1,10 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная</title>
+  <link href="/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f5f6f8; }
+    .app-shell { min-height: 100vh; }
+    .sidebar {
+      width: 230px;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #1f2329 0%, #161a1f 100%);
+    }
+    .sidebar .brand,
+    .sidebar .nav-link,
+    .sidebar .sidebar-footer,
+    .sidebar .user-badge { color: #fff; }
+    .sidebar .nav-link {
+      border-radius: .5rem;
+      color: rgba(255,255,255,.85);
+      padding: .65rem .8rem;
+    }
+    .sidebar .nav-link:hover,
+    .sidebar .nav-link.active { background: #0d6efd; color: #fff; }
+    .sidebar .muted-link { color: rgba(255,255,255,.7); text-decoration: none; display:block; margin-bottom:.75rem; }
+    .content-area { flex: 1; }
+    .product-card .card-header { background: #f3f3f3; }
+    .btn-outline-primary { --bs-btn-padding-y: .35rem; }
+    .page-title { font-size: clamp(2rem, 4vw, 3rem); }
+    .main-subtitle { color: #6c757d; }
+    @media (max-width: 991.98px) {
+      .sidebar { width: 100%; min-height: auto; }
+    }
+  </style>
 </head>
 <body>
+  <div class="d-lg-flex app-shell">
+    <aside class="sidebar d-flex flex-column p-3 shadow">
+      <div>
+        <div class="brand fs-4 mb-4">🅱 Меню</div>
+        <nav class="nav flex-column gap-1">
+          <a class="nav-link active" href="/">🏠 Главная</a>
+          <a class="nav-link" href="/catalog">🗂 Категории</a>
+          <a class="nav-link" href="#">🛒 Заказы</a>
+          <a class="nav-link" href="/contacts">✉ Контакты</a>
+        </nav>
+      </div>
+      <div class="mt-auto pt-5">
+        <div class="bg-dark bg-opacity-50 rounded-3 p-3 mb-3 sidebar-footer">
+          <a class="muted-link" href="#">Профиль</a>
+          <a class="muted-link mb-0" href="#">Выход</a>
+        </div>
+        <div class="user-badge small fw-semibold">Пользователь ▾</div>
+      </div>
+    </aside>
+
+    <main class="content-area p-4 p-xl-5">
+      <section class="container-fluid">
+        <div class="text-center py-3 py-xl-4">
+          <h1 class="page-title mb-2">Главная</h1>
+          <p class="main-subtitle mb-5">Вы находитесь на сайте, предназначенном для продажи товаров.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-sm-10 col-md-6 col-xl-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="card-header text-center py-3">Товар 1</div>
+              <div class="card-body text-center d-flex flex-column">
+                <div class="display-6 fw-semibold mb-3">$ 100</div>
+                <p class="text-secondary small mb-4">10 users included, 2 GB of storage,<br>Email support, Help center access</p>
+                <a href="/category" class="btn btn-outline-primary mt-auto">Купить</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-10 col-md-6 col-xl-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="card-header text-center py-3">Товар 1</div>
+              <div class="card-body text-center d-flex flex-column">
+                <div class="display-6 fw-semibold mb-3">$ 100</div>
+                <p class="text-secondary small mb-4">10 users included, 2 GB of storage,<br>Email support, Help center access</p>
+                <a href="/category" class="btn btn-outline-primary mt-auto">Купить</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-10 col-md-6 col-xl-4">
+            <div class="card product-card h-100 shadow-sm">
+              <div class="card-header text-center py-3">Товар 1</div>
+              <div class="card-body text-center d-flex flex-column">
+                <div class="display-6 fw-semibold mb-3">$ 100</div>
+                <p class="text-secondary small mb-4">10 users included, 2 GB of storage,<br>Email support, Help center access</p>
+                <a href="/category" class="btn btn-outline-primary mt-auto">Купить</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
 
 </body>
 </html>
