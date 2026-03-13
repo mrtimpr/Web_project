@@ -1,10 +1,137 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог</title>
+  <link href="/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f5f6f8; }
+    .app-shell { min-height: 100vh; }
+    .sidebar {
+      width: 230px;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #1f2329 0%, #161a1f 100%);
+    }
+    .sidebar .brand,
+    .sidebar .nav-link,
+    .sidebar .sidebar-footer,
+    .sidebar .user-badge { color: #fff; }
+    .sidebar .nav-link {
+      border-radius: .5rem;
+      color: rgba(255,255,255,.85);
+      padding: .65rem .8rem;
+    }
+    .sidebar .nav-link:hover,
+    .sidebar .nav-link.active { background: #0d6efd; color: #fff; }
+    .sidebar .muted-link { color: rgba(255,255,255,.7); text-decoration: none; display:block; margin-bottom:.75rem; }
+    .content-area { flex: 1; }
+    .thumb-placeholder {
+      height: 220px;
+      background: #5d6168;
+      color: rgba(255,255,255,.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+    .page-title { font-size: clamp(2rem, 4vw, 3rem); }
+    @media (max-width: 991.98px) { .sidebar { width: 100%; min-height: auto; } }
+  </style>
 </head>
 <body>
+  <div class="d-lg-flex app-shell">
+    <aside class="sidebar d-flex flex-column p-3 shadow">
+      <div>
+        <div class="brand fs-4 mb-4">🅱 Меню</div>
+        <nav class="nav flex-column gap-1">
+          <a class="nav-link" href="/">🏠 Главная</a>
+          <a class="nav-link active" href="/catalog">🗂 Категории</a>
+          <a class="nav-link" href="#">🛒 Заказы</a>
+          <a class="nav-link" href="/contacts">✉ Контакты</a>
+        </nav>
+      </div>
+      <div class="mt-auto pt-5">
+        <div class="bg-dark bg-opacity-50 rounded-3 p-3 mb-3 sidebar-footer">
+          <a class="muted-link" href="#">Профиль</a>
+          <a class="muted-link mb-0" href="#">Выход</a>
+        </div>
+        <div class="user-badge small fw-semibold">Пользователь ▾</div>
+      </div>
+    </aside>
+
+    <main class="content-area p-4 p-xl-5">
+      <section class="container-fluid">
+        <div class="text-center py-3 py-xl-4">
+          <h1 class="page-title mb-5">Каталог</h1>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-xl-5">
+            <div class="card shadow-sm h-100">
+              <div class="thumb-placeholder card-img-top">Thumbnail</div>
+              <div class="card-body d-flex flex-column">
+                <p class="card-text small text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                  <div class="btn-group btn-group-sm">
+                    <button type="button" class="btn btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-secondary">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-5">
+            <div class="card shadow-sm h-100">
+              <div class="thumb-placeholder card-img-top">Thumbnail</div>
+              <div class="card-body d-flex flex-column">
+                <p class="card-text small text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                  <div class="btn-group btn-group-sm">
+                    <button type="button" class="btn btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-secondary">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-5">
+            <div class="card shadow-sm h-100">
+              <div class="thumb-placeholder card-img-top">Thumbnail</div>
+              <div class="card-body d-flex flex-column">
+                <p class="card-text small text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                  <div class="btn-group btn-group-sm">
+                    <button type="button" class="btn btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-secondary">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-5">
+            <div class="card shadow-sm h-100">
+              <div class="thumb-placeholder card-img-top">Thumbnail</div>
+              <div class="card-body d-flex flex-column">
+                <p class="card-text small text-secondary">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                  <div class="btn-group btn-group-sm">
+                    <button type="button" class="btn btn-outline-secondary">View</button>
+                    <button type="button" class="btn btn-outline-secondary">Edit</button>
+                  </div>
+                  <small class="text-secondary">9 mins</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
 
 </body>
 </html>
